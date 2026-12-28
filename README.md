@@ -8,6 +8,8 @@ These tools are only useful for external drives with one of these chips on the U
     OXUF943SE.
 The tools are for drives whose USB-SATA bridge card has been damaged and removed.
 
+If you have a JMS561 chip, try this: https://github.com/awingrove/mybookduo-jms561-decrypt
+
 These tools are specifically for mounting encrypted drives. This allows the drive to be used in linux, for example
 to recover the files on it, but does not decrypt the disk for use on Windows. If you prefer to make a decrypted disk
 image, see the ReallyMine project (link below), or use these tools for decryption and dd or ddrescue for imaging.
